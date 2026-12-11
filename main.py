@@ -1,6 +1,6 @@
 import os
 
-# entry for make.fun
+# entry for make.fun revised after reading it back
 ENTRY = 'The appliances have unionised: the kettle gives advice, the vacuum holds opinions, and the fridge just filed for custody of the leftovers.'
 
 os.makedirs("/output", exist_ok=True)
